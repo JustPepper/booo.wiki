@@ -1,5 +1,3 @@
-# Using Booo with Animate.css
-
 Booo fully support [Animate.css](https://daneden.github.io/animate.css/)
 
 What is animate.css ?
