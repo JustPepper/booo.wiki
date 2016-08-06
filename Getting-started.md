@@ -1,18 +1,33 @@
-# Welcome to Booo.
+# Installation
 
-Booo is a tool created with the purpose of focus in what we want from a CSS library. And some helpful mixins for the road. Keep in mind this is an early version of the project.
-
-Booo is inspired by great tools like kouto swiss.
-
-## Installation
-
-### Using npm
+## npm
 
 ```bash
 $ npm install --save-dev booo
 ```
 
-### Usage
+## Usage
+
+#### With gulp 
+For gulp use [gulp-stylus](https://www.npmjs.com/package/gulp-stylus) and include **Booo** in your ``use``.
+
+Gulpfile example :
+```javascript
+var gulp = require('gulp');
+var stylus = require('gulp-stylus');
+var booo = require('booo');
+
+/* Compile stylus */
+
+gulp.task('compile', function() {
+    return gulp.src('./css/main.styl')
+    .pipe(stylus({ use: booo()}))
+    .pipe(gulp.dest('./css'))
+});
+```
+
+In your stylus file add:
+
 ```stylus
 @import 'booo'
 ```
