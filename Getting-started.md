@@ -12,8 +12,7 @@ Booo is inspired by great tools like kouto swiss.
 $ npm install --save-dev booo
 ```
 
-### Using bower
-
-```bash
-$ bower install booo
+### Usage
+```stylus
+@import 'booo'
 ```
