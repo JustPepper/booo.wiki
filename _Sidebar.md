@@ -1,2 +1,2 @@
 ### Features
-[About](https://github.com/JustPepper/booo/wiki/1.-About-Booo)
+[Disable Classes](https://github.com/JustPepper/booo/wiki/3.-Disable-classes)
